@@ -25,6 +25,7 @@ Laravel 環境構築
 ・php artisan migrate  
 ・php artisan key:generate  
 ・php artisan db:seed
+・php artisan storage:link
 
 "The stream or file could not be opened"エラーが発生した場合  
 src ディレクトリにある storage ディレクトリに権限を設定  
