@@ -83,8 +83,13 @@
     border-radius: 3px;
 }
 
+.addition__button-link {
+     text-decoration: none;
+}
+
 .back__button {
     background-color: gray;
+    text-decoration: none;
 }
 
 .submit__button {

@@ -23,6 +23,7 @@
         <div class="product__inner-left">
             <!-- 商品検索欄 -->
             <form action="/products/search" method="get">
+                @csrf
                 <!-- 商品検索バー -->
                 <div class="left__content">
                     <input class="search-form__item-input" type="text" name="keyword" placeholder="商品名で検索" value="{{ old('keyword', request('keyword')) }}">
