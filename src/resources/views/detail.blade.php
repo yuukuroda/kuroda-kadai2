@@ -87,7 +87,9 @@
             <div class="detail__bottom">
                 <div class="form__button">
                     <!-- 戻る -->
-                    <button class="form__button-submit back__button" type="submit" name="action" value="back">戻る</button>
+                    <a href="/products" class="addition__button-link">
+                        <button class="form__button-submit back__button" type="button">戻る</button>
+                    </a>
                     <!-- 変更を保存 -->
                     <button class="form__button-submit submit__button" type="submit">変更を保存</button>
                 </div>
