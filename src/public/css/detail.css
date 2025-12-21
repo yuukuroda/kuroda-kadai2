@@ -1,0 +1,107 @@
+.detail__content {
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    width: 100%;
+    margin: 0;
+}
+
+.detail__heading {
+    font-size: 15px;
+}
+
+.detail__heading__link {
+    text-decoration: none;
+}
+
+.detail__inner {
+    max-width: 800px;
+    position: relative;
+    top: 30px;
+    margin: auto;
+}
+
+.detail__top {
+    margin-top: 10px;
+    display: flex;
+    width: 100%;
+}
+
+.detail__top--left {
+    width: 50%;
+}
+
+.img_preview {
+    width: 90%;
+}
+
+.image__input {
+    width: 100px;
+}
+
+.detail__top--right {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+.form__label {
+    margin-bottom: 10px;
+}
+
+.form__input--text input {
+    width: 90%;
+    margin-bottom: 20px;
+}
+
+.checkbox__label {
+    display: flex;
+    align-items: center;
+    margin-right: 10px;
+}
+
+.detail__middle {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.form__input--textarea textarea {
+    width: 100%;
+    margin-bottom: 20px;
+    height: 100px;
+}
+
+.detail__bottom {
+    display: flex;
+    justify-content: center;
+}
+
+.form__button-submit {
+    width: 100px;
+    height: 30px;
+    border: none;
+    border-radius: 3px;
+}
+
+.back__button {
+    background-color: gray;
+}
+
+.submit__button {
+    background-color: #ffe101;
+}
+.detail__delete {
+    position: relative;
+    left: 250px;
+}
+
+.delete-form__button-submit {
+    /* 背景色を「薄いグレー」にして、ホバーで「赤」にする例 */
+    background-color: #f8f9fa;
+    border: none;
+    color: red;
+}
+
+.form__error {
+    color: red;
+}

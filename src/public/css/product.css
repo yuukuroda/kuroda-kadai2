@@ -1,0 +1,152 @@
+.product_content {
+  background-color: #f5f5f5; 
+    min-height: 100vh;
+    width: 100%;
+    margin: 0;
+}
+
+.product__heading {
+    line-height: 30px;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 10px;
+}
+
+.addition__button {
+   width: 140px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.addition__button-submit {
+    padding: 5px;
+    border: none;
+  border-radius: 3px;
+    background-color: #ffc401;
+}
+
+.product__inner {
+display: flex;
+}
+
+.product__inner-left {
+    padding: 0px 10px;
+    width: 20%;
+}
+
+.left__content {
+    max-width: 100%;
+}
+
+.search-form__item-input {
+    padding: 7px;
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 30px;
+  color:gray;
+  appearance: none;
+}
+
+
+.search__button-submit {
+    margin-top: 10px;
+    margin-bottom: 30px;
+    padding: 5px;
+  width: 100%;
+  border: none;
+  border-radius: 3px;
+  background-color: #ffe101;
+  appearance: none;
+}
+
+.select__order {
+   margin-top: 10px;
+    margin-bottom: 5px;
+    padding: 5px;
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+}
+
+.modal__detail-form {
+  
+  max-width: 110px;
+  
+}
+
+.modal-form__text {  
+  padding: 7px;
+  width: 100%;
+  border: solid;
+  border-radius: 20px;
+  border-color: #ffc401;
+  display: inline-block;
+  font-size: 12px;
+  text-align: center;
+}
+
+.modal__close-btn {
+  text-decoration: none;
+}
+
+
+.product__inner-right {
+    padding: 10px;
+    width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.detail__link {
+  text-decoration: none;
+}
+
+.product__display {
+  margin: 1%;
+  max-width: 31%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 0 1px rgb(149, 149, 149);
+}
+
+.product__img {
+  width: 100%;
+    height: auto;
+}
+
+.img_preview {
+  width: 100%;
+}
+
+.name__price {
+  display: flex;
+  justify-content: space-between;
+  background-color:white;
+}
+
+.product__name {
+  font-size: 13px;
+  color: black;
+  text-decoration: none;
+}
+
+.product__price {
+  font-size: 13px;
+}
+
+.product__inner-right nav {
+    width: 100%; 
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+svg.w-5.h-5 {
+    /*paginateメソッドの矢印の大きさ調整のために追加*/
+    width: 30px;
+    height: 30px;
+  }
+
+.flex.items-center.justify-between div:first-child {
+    display: none;
+}
